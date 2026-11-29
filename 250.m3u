@@ -206,8 +206,6 @@ udp://@225.33.23.211:5000
 udp://@225.33.23.223:5000
 #EXTINF: -1 group-title='Детские',Карусель
 udp://@225.77.225.8:5000
-#EXTINF:-1 group-title='Детские',СТС Kids
-https://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTINF:-1 group-title='Детские',DuckTV
 https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
 #EXTINF:-1 group-title='Детские',Gulli girl
@@ -300,16 +298,12 @@ https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
 https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
 #EXTINF:-1 group-title='Разные',Авто24
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
-#EXTINF:-1 group-title='Разные',Диалоги о рыбалке
-https://flussonic.mkpnet.ru/tv-695a246cce5fb820/video.m3u8
 #EXTINF:-1 group-title='Разные',Загородная Жизнь
 https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
-#EXTINF:-1 group-title='Разные',Мужской
-https://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:-1 group-title="Разные",Охота и рыбалка
+https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title='Кино',НСТ
 http://176.118.197.101/HCT/index.m3u8
-#EXTINF:-1 group-title='Кино',А2
-https://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 #EXTINF:-1 group-title='Кино',Amedia HIT
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title='Кино',viju TV1000
