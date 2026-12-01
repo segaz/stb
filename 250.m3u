@@ -1,4 +1,4 @@
-﻿﻿#EXTM3U url-tvg='http://www.teleguide.info/download/new3/xmltv.xml.gz'
+﻿﻿#EXTM3U url-tvg="http://iptvx.one/epg/epg.xml.gz"
 #EXTINF: -1 group-title='RTmc', Первый канал
 udp://@239.1.26.161:5000
 #EXTINF: -1 group-title='RTmc', Россия 1
