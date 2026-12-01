@@ -324,12 +324,14 @@ https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+
 #EXTINF:-1 group-title="Кино",Русский Бестселлер
 https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
 #EXTINF:-1 group-title="Кино",Русский Детектив
 https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
 #EXTINF:-1 group-title="Кино",Русский роман
-https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8﻿﻿#EXTM3U url-tvg='http://www.teleguide.info/download/new3/xmltv.xml.gz'
+https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8﻿﻿
+#EXTM3U url-tvg='http://www.teleguide.info/download/new3/xmltv.xml.gz'
 #EXTINF: -1 group-title='RTmc', Первый канал
 udp://@239.1.26.161:5000
 #EXTINF: -1 group-title='RTmc', Россия 1
@@ -635,6 +637,7 @@ https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
 https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
 #EXTINF:-1 group-title="Разные",Загородная жизнь
 https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+
 #EXTINF:-1 group-title="Кино",Amedia Hit
 https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
 #EXTINF:-1 group-title="Кино",viju TV1000
