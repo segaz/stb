@@ -655,12 +655,6 @@ https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="Кино",Кинохит
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
-#EXTINF:-1 group-title="Кино",Русский Бестселлер
-https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
-#EXTINF:-1 group-title="Кино",Русский Детектив
-https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
-#EXTINF:-1 group-title="Кино",Русский роман
-https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
 #EXTINF:-1 group-title="Кино",.sci-fi
 https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
 #EXTINF:-1 group-title="Кино",КиноАрм
@@ -678,11 +672,18 @@ http://176.118.197.101/Illuzion+/index.m3u8
 #EXTINF:-1 group-title="Кино",SHOT TV
 http://178.134.1.158:8081/shottv/index.m3u8
 #EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
-http://178.134.1.158:8081/mosfilm/index.m3u8#EXTINF:-1 tvg-name="Русский Роман" group-title="Фильмовые-тест",Русский Роман
+http://178.134.1.158:8081/mosfilm/index.m3u8
+#EXTINF:-1 group-title="Кино",Русский Бестселлер
+https://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
+#EXTINF:-1 group-title="Кино",Русский Детектив
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 group-title="Кино",Русский роман
+https://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
+#EXTINF:-1 group-title="Кино",Русский Роман
 http://s2.00x00.es/10157/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="Победа" group-title="Фильмовые-тест",Победа
+#EXTINF:-1 group-title="Кино",Победа
 http://s2.00x00.es/10175/index.m3u8?token=0C0BB8C458E3
-#EXTINF:-1 tvg-name="День Победы" group-title="Фильмовые-тест",День Победы
+#EXTINF:-1 group-title="Кино",День Победы
 http://s2.00x00.es/10177/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Кино",Комедия
 http://176.118.197.101/Komediya/mono.m3u8
