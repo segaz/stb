@@ -334,8 +334,6 @@ http://s2.00x00.es/10175/index.m3u8?token=0C0BB8C458E3
 http://s2.00x00.es/10177/index.m3u8?token=0C0BB8C458E3
 #EXTINF:-1 group-title="Кино",.sci-fi
 https://flussonic.mkpnet.ru/tv-e80cc885d4ae14d1/video.m3u8
-#EXTINF:-1 group-title="Кино",КиноАрм
-http://185.57.68.33:8091/255/index.m3u8
 #EXTINF:-1 group-title="Кино",Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",КиноСезон
