@@ -218,6 +218,16 @@ https://rpn3.bozztv.com/dvrfl07/ushba78/tracks-v1a1/mono.ts.m3u8
 udp://@225.77.225.3:5000
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://185.46.16.239:8000/Shanson
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://185.46.48.18:80/shanson/mono.m3u8
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://91.205.196.7:8000/play/a01w
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
+http://176.113.48.221:8986/118
 #EXTINF: -1 group-title="Музыка",Новое Радио Хит
 http://live.novoeradio.by:8081/live/novoeradio_1080p/chunks.m3u8
 #EXTINF:-1 group-title="Музыка",Страна FM
