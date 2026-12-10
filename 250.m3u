@@ -226,8 +226,6 @@ http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
 http://194.143.148.28:8080/MCM/tracks-v1a1/mono.m3u8
 #EXTINF: -1 group-title="Музыка",Retro Music
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF: -1 group-title="Музыка",Radio M2O 
-https://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/index.m3u8
 #EXTINF:-1 group-title="Разные",ЛюксТВ Тутаев (8.00-20.00) 
 https://www.lux-tv.ru/tvstream/hls/mystream.m3u8
 #EXTINF:-1 group-title="Разные",Камин
@@ -242,10 +240,6 @@ http://s2.00x00.es/10177/index.m3u8?token=0C0BB8C458E3
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:-1 group-title="Кино",КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
-#EXTINF:-1 group-title="Кино",SHOT TV
-http://178.134.1.158:8081/shottv/index.m3u8
-#EXTINF:-1 group-title="Кино",Мосфильм. Золотая коллекция
-http://178.134.1.158:8081/mosfilm/index.m3u8
 #EXTINF:-1 group-title="Кино",Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 group-title='КиноЗал',Смотрим
@@ -256,30 +250,6 @@ http://tvoetv.space:8080/tvoetv/index.m3u8
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8 
 #EXTINF:-1 group-title='КиноЗал',T+
 http://213.108.175.226/telplushd/index.m3u8
-#EXTINF:-1 group-title='КиноЗал',Cineman
-http://185.57.68.33:80/255/playlist.m3u8
-#EXTINF:-1 group-title='КиноЗал',Mr. Bean
-https://fl1003.bozztv.com/ushba45/index.m3u8
-#EXTINF:-1 group-title='КиноЗал',Бенни Хилл
-https://fl1003.bozztv.com/ushba62/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 24
-https://fl1003.bozztv.com/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 25
-https://fl1003.bozztv.com/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 26
-https://fl1003.bozztv.com/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 28
-https://fl1003.bozztv.com/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 29
-https://fl1003.bozztv.com/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 31
-https://fl1003.bozztv.com/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 33
-https://fl1003.bozztv.com/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 34
-https://fl1003.bozztv.com/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title='КиноЗал',КиноЗал 35
-https://fl1003.bozztv.com/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title='КиноЗал',Кинозал  37 
 https://rpn3.bozztv.com/dvrfl07/ushba65/index.m3u8
 #EXTINF:-1 group-title='КиноЗал',Кинозал  39
