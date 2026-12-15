@@ -137,7 +137,7 @@ http://91.205.196.7:8000/play/a02w
 http://91.205.196.7:8000/play/a02z
 #EXTINF: -1 group-title="Спорт",Матч! Футбол 2 HD
 http://91.205.196.7:8000/play/a030
-Матч! Футбол 3 HD
+#EXTINF: -1 group-title="Спорт",Матч! Футбол 3 HD
 http://185.57.68.33/110/mpegts
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
