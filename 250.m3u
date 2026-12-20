@@ -141,12 +141,12 @@ http://91.205.196.7:8000/play/a030
 http://185.57.68.33/110/mpegts
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
+#EXTINF:-1 group-title="Музыка" ,rШансон ТВ
+https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 http://185.46.48.18:80/shanson/mono.m3u8
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
-#EXTINF:-1 group-title="Музыка" ,Шансон ТВ
-http://91.205.196.7:8000/play/a01w
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 http://176.113.48.221:8986/118
 #EXTINF: -1 group-title="Музыка",Кино концерт в Лужниках
