@@ -149,7 +149,7 @@ http://tv.ttk.mx:9111
 http://tv.ttk.mx:9112
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
-#EXTINF:-1 group-title="Музыка" ,rШансон ТВ
+#EXTINF:-1 group-title="Музыка" ,Шансон ТВ [radio]
 https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ
 http://185.46.48.18:80/shanson/mono.m3u8
