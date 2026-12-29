@@ -127,10 +127,6 @@ https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
 https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
 #EXTINF: -1 group-title="Спорт",Матч!
 udp://@225.77.225.3:5000
-#EXTINF: -1 group-title="Спорт",Матч! Футбол 3 HD
-http://185.57.68.33/110/mpegts
-#EXTINF:-1 group-title="Спорт", МАТЧ! Боец
-https://flussonic.mkpnet.ru/tv-7a5f996197077375/video.m3u8
 #EXTINF:-1 group-title="Спорт",МАТЧ! Игра
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
 #EXTINF:-1 group-title="Спорт",МАТЧ! Арена
@@ -146,7 +142,8 @@ http://tv.ttk.mx:9108
 #EXTINF:-1 group-title="Спорт",МАТЧ! футбол 2
 http://tv.ttk.mx:9111
 #EXTINF:-1 group-title="Спорт",Матч! Футбол 3
-http://tv.ttk.mx:9112
+http://tv.ttk.mx:9112#EXTINF: -1 group-title="Спорт",Матч! Футбол 3 HD
+http://185.57.68.33/110/mpegts
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
 udp://@225.77.225.20:5000
 #EXTINF:-1 group-title="Музыка" ,Шансон ТВ [radio]
