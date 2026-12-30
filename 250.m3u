@@ -137,11 +137,6 @@ https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 group-title="Спорт",Телеканал КХЛ
 https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
-#EXTINF:-1 group-title="Спорт",Матч! футбол 1
-http://tv.ttk.mx:9108
-#EXTINF:-1 group-title="Спорт",МАТЧ! футбол 2
-http://tv.ttk.mx:9111
-#EXTINF:-1 group-title="Спорт",Матч! Футбол 3
 http://tv.ttk.mx:9112#EXTINF: -1 group-title="Спорт",Матч! Футбол 3 HD
 http://185.57.68.33/110/mpegts
 #EXTINF: -1 group-title="Музыка",МУЗ-ТВ
